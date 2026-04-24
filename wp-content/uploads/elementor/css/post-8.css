@@ -1,0 +1,783 @@
+.elementor-8 .elementor-element.elementor-element-8ca16cf {
+  --display: flex;
+  --min-height: 100vh;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --overlay-opacity: 1;
+}
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ffffff;
+}
+.elementor-8 .elementor-element.elementor-element-8ca16cf::before,
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf
+  > .e-con-inner
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf
+  > .e-con-inner
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-8ca16cf
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer::before {
+  --background-overlay: "";
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #ff9f0000 78%, #ff9f00 100%);
+}
+.elementor-8 .elementor-element.elementor-element-8ca16cf,
+.elementor-8 .elementor-element.elementor-element-8ca16cf::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-3df3273 {
+  --display: grid;
+  --e-con-grid-template-columns: repeat(3, 1fr);
+  --e-con-grid-template-rows: repeat(1, 1fr);
+  --grid-auto-flow: row;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-f95d352 {
+  --display: flex;
+  --justify-content: center;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-ab88b9e {
+  text-align: left;
+}
+.elementor-8 .elementor-element.elementor-element-ab88b9e img {
+  max-width: 34%;
+}
+.elementor-8 .elementor-element.elementor-element-b7cca62 {
+  --display: flex;
+  --justify-content: center;
+  --background-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-6cb34a3
+  .elementor-icon-list-icon
+  i {
+  transition: color 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-6cb34a3
+  .elementor-icon-list-icon
+  svg {
+  transition: fill 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-6cb34a3 {
+  --e-icon-list-icon-size: 14px;
+  --icon-vertical-offset: 0px;
+}
+.elementor-8
+  .elementor-element.elementor-element-6cb34a3
+  .elementor-icon-list-item
+  > .elementor-icon-list-text,
+.elementor-8
+  .elementor-element.elementor-element-6cb34a3
+  .elementor-icon-list-item
+  > a {
+  font-family: "Jua", Sans-serif;
+  font-weight: 400;
+}
+.elementor-8
+  .elementor-element.elementor-element-6cb34a3
+  .elementor-icon-list-text {
+  color: #000000;
+  transition: color 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-6cb34a3
+  .elementor-icon-list-item:hover
+  .elementor-icon-list-text {
+  color: #000000a3;
+}
+.elementor-8 .elementor-element.elementor-element-43d7452 {
+  --display: flex;
+  --flex-direction: row;
+  --container-widget-width: calc(
+    (1 - var(--container-widget-flex-grow)) * 100%
+  );
+  --container-widget-height: 100%;
+  --container-widget-flex-grow: 1;
+  --container-widget-align-self: stretch;
+  --flex-wrap-mobile: wrap;
+  --justify-content: flex-end;
+  --align-items: center;
+  --gap: 8px 8px;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-88d192c {
+  --grid-template-columns: repeat(0, auto);
+  --icon-size: 21px;
+  --grid-column-gap: 5px;
+  --grid-row-gap: 0px;
+}
+.elementor-8
+  .elementor-element.elementor-element-88d192c
+  .elementor-widget-container {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-88d192c
+  .elementor-social-icon {
+  background-color: #ff9f00;
+}
+.elementor-8
+  .elementor-element.elementor-element-88d192c
+  .elementor-social-icon
+  i {
+  color: #000000;
+}
+.elementor-8
+  .elementor-element.elementor-element-88d192c
+  .elementor-social-icon
+  svg {
+  fill: #000000;
+}
+.elementor-8 .elementor-element.elementor-element-1bd899b .elementor-button {
+  font-family: "Jua", Sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #000000;
+  border-radius: 8px 8px 8px 8px;
+}
+.elementor-8 .elementor-element.elementor-element-c0a0c0b {
+  --spacer-size: 600px;
+}
+.elementor-8 .elementor-element.elementor-element-4a59a9c {
+  --spacer-size: 88px;
+}
+.elementor-8 .elementor-element.elementor-element-3c2d981 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --margin-top: -80px;
+  --margin-bottom: 0px;
+  --margin-left: 0px;
+  --margin-right: 0px;
+}
+.elementor-8
+  .elementor-element.elementor-element-3c2d981:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-3c2d981
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #ff9f0000 0%, #ff9f00 30%);
+}
+.elementor-8 .elementor-element.elementor-element-3c2d981,
+.elementor-8 .elementor-element.elementor-element-3c2d981::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-0089e57 {
+  --display: flex;
+  --flex-direction: row;
+  --container-widget-width: calc(
+    (1 - var(--container-widget-flex-grow)) * 100%
+  );
+  --container-widget-height: 100%;
+  --container-widget-flex-grow: 1;
+  --container-widget-align-self: stretch;
+  --flex-wrap-mobile: wrap;
+  --justify-content: center;
+  --align-items: center;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-0b0e146 {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-0b0e146
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-c5fd214 .elementor-button {
+  font-family: "Jua", Sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  fill: #000000;
+  color: #000000;
+  background-color: #ffffff;
+  border-radius: 8px 8px 8px 8px;
+}
+.elementor-8 .elementor-element.elementor-element-f7b7e5f {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-219737f {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-219737f:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-219737f
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ffffff;
+}
+.elementor-8 .elementor-element.elementor-element-219737f,
+.elementor-8 .elementor-element.elementor-element-219737f::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-eae55c5 {
+  --spacer-size: 100px;
+}
+.elementor-8 .elementor-element.elementor-element-5c05624 {
+  --display: flex;
+  --flex-direction: row;
+  --container-widget-width: initial;
+  --container-widget-height: 100%;
+  --container-widget-flex-grow: 1;
+  --container-widget-align-self: stretch;
+  --flex-wrap-mobile: wrap;
+  --gap: 0px 0px;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-642ec3d {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-ffe269a img {
+  border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  border-color: #000000;
+  border-radius: 20px 20px 20px 20px;
+}
+.elementor-8 .elementor-element.elementor-element-ebd695a {
+  --display: grid;
+  --e-con-grid-template-columns: repeat(1, 1fr);
+  --e-con-grid-template-rows: repeat(2, 1fr);
+  --grid-auto-flow: row;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-43cb48d {
+  --display: flex;
+  --justify-content: center;
+  --background-transition: 0.3s;
+  border-style: solid;
+  --border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  --border-top-width: 3px;
+  --border-right-width: 3px;
+  --border-bottom-width: 3px;
+  --border-left-width: 3px;
+  border-color: #000000;
+  --border-color: #000000;
+  --border-radius: 20px 20px 20px 20px;
+}
+.elementor-8
+  .elementor-element.elementor-element-43cb48d:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-43cb48d
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ff9f00;
+}
+.elementor-8 .elementor-element.elementor-element-43cb48d,
+.elementor-8 .elementor-element.elementor-element-43cb48d::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-4bb3f78 {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-4bb3f78
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-60f71e4 {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-60f71e4
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-7a00de3 {
+  --display: flex;
+  --background-transition: 0.3s;
+  border-style: solid;
+  --border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  --border-top-width: 3px;
+  --border-right-width: 3px;
+  --border-bottom-width: 3px;
+  --border-left-width: 3px;
+  border-color: #000000;
+  --border-color: #000000;
+  --border-radius: 20px 20px 20px 20px;
+}
+.elementor-8
+  .elementor-element.elementor-element-7a00de3:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-7a00de3
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ff9f00;
+}
+.elementor-8 .elementor-element.elementor-element-7a00de3,
+.elementor-8 .elementor-element.elementor-element-7a00de3::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-af5caf8 img {
+  border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  border-color: #000000;
+  border-radius: 10px 10px 10px 10px;
+}
+.elementor-8 .elementor-element.elementor-element-b9e06f2 {
+  --display: flex;
+  --flex-direction: row;
+  --container-widget-width: initial;
+  --container-widget-height: 100%;
+  --container-widget-flex-grow: 1;
+  --container-widget-align-self: stretch;
+  --flex-wrap-mobile: wrap;
+  --justify-content: space-between;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-339a260 .elementor-button {
+  font-family: "Jua", Sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #000000;
+  border-radius: 8px 8px 8px 8px;
+}
+.elementor-8 .elementor-element.elementor-element-817c582 .elementor-button {
+  font-family: "Jua", Sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #000000;
+  border-radius: 8px 8px 8px 8px;
+}
+.elementor-8 .elementor-element.elementor-element-d1d0299 {
+  --spacer-size: 100px;
+}
+.elementor-8 .elementor-element.elementor-element-81da23e {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-81da23e:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-81da23e
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ff9f00;
+}
+.elementor-8 .elementor-element.elementor-element-81da23e,
+.elementor-8 .elementor-element.elementor-element-81da23e::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-6f785c2 {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-7561142 {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-846053c {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-4dd861a {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-4dd861a
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-dec945e {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-831df03 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-831df03:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-831df03
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ff9f00;
+}
+.elementor-8 .elementor-element.elementor-element-831df03,
+.elementor-8 .elementor-element.elementor-element-831df03::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-0da0afa {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-479f960 {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-9f56d4e {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-9f56d4e
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-e103077 {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-af7d038 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-af7d038:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-af7d038
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ffffff;
+}
+.elementor-8 .elementor-element.elementor-element-af7d038,
+.elementor-8 .elementor-element.elementor-element-af7d038::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-45963e7 {
+  --spacer-size: 100px;
+}
+.elementor-8 .elementor-element.elementor-element-64547d0 {
+  --display: flex;
+  --flex-direction: row;
+  --container-widget-width: initial;
+  --container-widget-height: 100%;
+  --container-widget-flex-grow: 1;
+  --container-widget-align-self: stretch;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-09af498 {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-e11eb6f {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-e3db1ff {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-e3db1ff
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-bc8a787 {
+  --spacer-size: 100px;
+}
+.elementor-8 .elementor-element.elementor-element-c41fe33 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-c41fe33:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-c41fe33
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ff9f00;
+}
+.elementor-8 .elementor-element.elementor-element-c41fe33,
+.elementor-8 .elementor-element.elementor-element-c41fe33::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-76d2e9a {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-5389555 {
+  --display: flex;
+  --flex-direction: row;
+  --container-widget-width: initial;
+  --container-widget-height: 100%;
+  --container-widget-flex-grow: 1;
+  --container-widget-align-self: stretch;
+  --flex-wrap-mobile: wrap;
+  --gap: 10px 10px;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-1f237c1 {
+  --display: flex;
+  --justify-content: center;
+  --background-transition: 0.3s;
+  border-style: solid;
+  --border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  --border-top-width: 3px;
+  --border-right-width: 3px;
+  --border-bottom-width: 3px;
+  --border-left-width: 3px;
+  border-color: #000000;
+  --border-color: #000000;
+  --border-radius: 20px 20px 20px 20px;
+}
+.elementor-8
+  .elementor-element.elementor-element-1f237c1:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-1f237c1
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #ffffff;
+}
+.elementor-8 .elementor-element.elementor-element-1f237c1,
+.elementor-8 .elementor-element.elementor-element-1f237c1::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-55c1773 {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-55c1773
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-708f885 {
+  text-align: left;
+}
+.elementor-8
+  .elementor-element.elementor-element-708f885
+  .elementor-heading-title {
+  color: #000000;
+  font-family: "Jua", Sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-a903698 {
+  --display: flex;
+  --justify-content: center;
+  --gap: 0px 0px;
+  --background-transition: 0.3s;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 0px;
+  --padding-right: 0px;
+}
+.elementor-8 .elementor-element.elementor-element-d199783 {
+  width: var(--container-widget-width, 118.056%);
+  max-width: 118.056%;
+  --container-widget-width: 118.056%;
+  --container-widget-flex-grow: 0;
+}
+.elementor-8 .elementor-element.elementor-element-d199783.elementor-element {
+  --flex-grow: 0;
+  --flex-shrink: 0;
+}
+.elementor-8 .elementor-element.elementor-element-d199783 img {
+  max-width: 100%;
+  border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  border-color: #000000;
+  border-radius: 20px 20px 20px 20px;
+}
+.elementor-8 .elementor-element.elementor-element-0e948cd {
+  --display: flex;
+  --justify-content: center;
+  --background-transition: 0.3s;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 0px;
+  --padding-right: 0px;
+}
+.elementor-8 .elementor-element.elementor-element-381c3bd {
+  width: var(--container-widget-width, 100%);
+  max-width: 100%;
+  --container-widget-width: 100%;
+  --container-widget-flex-grow: 0;
+}
+.elementor-8 .elementor-element.elementor-element-381c3bd.elementor-element {
+  --flex-grow: 0;
+  --flex-shrink: 0;
+}
+.elementor-8 .elementor-element.elementor-element-381c3bd img {
+  max-width: 100%;
+  border-style: solid;
+  border-width: 3px 3px 3px 3px;
+  border-color: #000000;
+  border-radius: 20px 20px 20px 20px;
+}
+.elementor-8 .elementor-element.elementor-element-3dc127d {
+  --spacer-size: 50px;
+}
+@media (min-width: 768px) {
+  .elementor-8 .elementor-element.elementor-element-09af498 {
+    --width: 100%;
+  }
+  .elementor-8 .elementor-element.elementor-element-a903698 {
+    --width: 40%;
+  }
+  .elementor-8 .elementor-element.elementor-element-0e948cd {
+    --width: 40%;
+  }
+}
+@media (max-width: 1024px) {
+  .elementor-8 .elementor-element.elementor-element-3df3273 {
+    --grid-auto-flow: row;
+  }
+  .elementor-8 .elementor-element.elementor-element-ebd695a {
+    --grid-auto-flow: row;
+  }
+}
+@media (max-width: 767px) {
+  .elementor-8 .elementor-element.elementor-element-3df3273 {
+    --e-con-grid-template-columns: repeat(1, 1fr);
+    --grid-auto-flow: row;
+  }
+  .elementor-8 .elementor-element.elementor-element-ab88b9e {
+    text-align: center;
+  }
+  .elementor-8 .elementor-element.elementor-element-43d7452 {
+    --justify-content: center;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-c5fd214
+    .elementor-button
+    .elementor-button-content-wrapper {
+    justify-content: center;
+  }
+  .elementor-8 .elementor-element.elementor-element-f7b7e5f {
+    --spacer-size: 1px;
+  }
+  .elementor-8 .elementor-element.elementor-element-ebd695a {
+    --e-con-grid-template-columns: repeat(1, 1fr);
+    --grid-auto-flow: row;
+  }
+  .elementor-8 .elementor-element.elementor-element-9f56d4e {
+    text-align: center;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-9f56d4e
+    .elementor-heading-title {
+    font-size: 44px;
+  }
+} /* Start custom CSS for container, class: .elementor-element-8ca16cf */
+body {
+  overflow-x: hidden;
+  background: #ff9f00;
+} /* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-219737f */
+.wave-shape {
+  clip-path: polygon(
+    0% 6%,
+    5% 4%,
+    10% 6%,
+    15% 4%,
+    20% 6%,
+    25% 4%,
+    30% 6%,
+    35% 4%,
+    40% 6%,
+    45% 4%,
+    50% 6%,
+    55% 4%,
+    60% 6%,
+    65% 4%,
+    70% 6%,
+    75% 4%,
+    80% 6%,
+    85% 4%,
+    90% 6%,
+    95% 4%,
+    100% 6%,
+
+    100% 94%,
+    95% 96%,
+    90% 94%,
+    85% 96%,
+    80% 94%,
+    75% 96%,
+    70% 94%,
+    65% 96%,
+    60% 94%,
+    55% 96%,
+    50% 94%,
+    45% 96%,
+    40% 94%,
+    35% 96%,
+    30% 94%,
+    25% 96%,
+    20% 94%,
+    15% 96%,
+    10% 94%,
+    5% 96%,
+    0% 94%
+  );
+} /* End custom CSS */
